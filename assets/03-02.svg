@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="960" viewBox="0 0 1280 960">
+  <defs>
+    <linearGradient id="plate2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A1510"/>
+      <stop offset="100%" style="stop-color:#14100D"/>
+    </linearGradient>
+    <linearGradient id="crab" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#C85840"/>
+      <stop offset="50%" style="stop-color:#E87850"/>
+      <stop offset="100%" style="stop-color:#C85840"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="960" fill="url(#plate2)"/>
+  <path d="M320,480 Q500,380 640,480 Q780,380 960,480 Q800,600 640,720 Q480,600 320,480" fill="url(#crab)"/>
+  <text x="640" y="800" font-family="Archivo,system-ui" font-size="18" fill="#9A8F83" text-anchor="middle" opacity="0.4">Norwegian King Crab — Placeholder</text>
+</svg>

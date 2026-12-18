@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>seepic — the ocean, traced</title>
+<meta name="description" content="Premium seafood with full provenance. Hover any fish to see its life story — where it was caught, who caught it, the water temperature that morning.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230B0A08'/><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='18' fill='%23E86C4A'>🐟</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Geist:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="scrollcraft.css">
+<style>
+  :root {
+    --sc-canvas:     #0B0A08;
+    --sc-surface:    #14100D;
+    --sc-ink:        #F2E8DD;
+    --sc-ink-soft:   #9A8F83;
+    --sc-accent:     #E86C4A;
+    --sc-accent-ink: #15110F;
+    --sc-font-display: "Archivo", system-ui, sans-serif;
+    --sc-font-text:    "Geist", system-ui, sans-serif;
+  }
+
+  /* Page-specific classes — do not restyle .sc-stage, .sc-copy or any [data-sc-*] */
+
+  /* Site bar — mark + single CTA label */
+  .site-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--sc-4) var(--sc-gutter);
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: linear-gradient(180deg, rgba(11,10,8,0.95) 0%, transparent 100%);
+  }
+  .mark {
+    font-family: var(--sc-font-display);
+    font-weight: 600;
+    font-size: var(--sc-t-sm);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--sc-ink);
+  }
+  .cta-nav {
+    font-family: var(--sc-font-text);
+    font-weight: 500;
+    font-size: var(--sc-t-sm);
+    color: var(--sc-accent);
+    text-decoration: none;
+    padding: var(--sc-2) var(--sc-4);
+    border: 1px solid var(--sc-accent);
+    border-radius: 100px;
+    transition: background 120ms var(--sc-ease-out), color 120ms var(--sc-ease-out);
+  }
+  .cta-nav:hover { background: var(--sc-accent); color: var(--sc-accent-ink); }
+  @media (hover: none) { .cta-nav:hover { background: transparent; color: var(--sc-accent); } }
+
+  /* Act 1 — Atmosphere: reveal (dimensional hero) */
+  .hero-stage {
+    position: relative;
+    height: 100%;
+  }
+  .hero-layer {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+  }
+  .hero-layer--bg { z-index: 0; transform: translateZ(0); }
+  .hero-layer--mid { z-index: 1; transform: translateZ(0); }
+  .hero-layer--fg { z-index: 2; transform: translateZ(0); pointer-events: none; }
+  .hero-copy {
+    position: relative;
+    z-index: 3;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 var(--sc-gutter);
+  }
+  .hero-headline {
+    font-size: clamp(var(--sc-t-2xl), 8vw, var(--sc-t-5xl));
+    line-height: 1.02;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    max-width: 42ch;
+  }
+  .hero-subtext {
+    margin-top: var(--sc-4);
+    font-size: var(--sc-t-lg);
+    line-height: 1.6;
+    color: var(--sc-ink-soft);
+    max-width: 52ch;
+  }
+  @media (max-width: 700px) {
+    .hero-headline { font-size: clamp(var(--sc-t-xl), 10vw, var(--sc-t-3xl)); }
+  }
+
+  /* Act 2 — Process: scrub (macro texture) */
+  .process-stage { position: relative; height: 100%; }
+  .process-poster { position: absolute; inset: 0; object-fit: cover; z-index: 0; }
+  .process-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
+  .process-scrim { position: absolute; inset: 0; z-index: 2; pointer-events: none; background: linear-gradient(90deg, rgba(11,10,8,0.85) 0%, transparent 55%); }
+  .process-copy { position: relative; z-index: 3; height: 100%; display: flex; flex-direction: column; justify-content: center; padding: 0 var(--sc-gutter); }
+  .process-headline { font-size: clamp(var(--sc-t-xl), 5vw, var(--sc-t-4xl)); line-height: 1.05; font-weight: 600; letter-spacing: -0.01em; max-width: 38ch; }
+  .process-subtext { margin-top: var(--sc-4); font-size: var(--sc-t-lg); line-height: 1.6; color: var(--sc-ink-soft); max-width: 48ch; }
+
+  /* Act 3 — Quality: pan (lateral product gallery) — PEAK ACT */
+  .quality-stage { position: relative; height: 100%; }
+  .quality-rail { display: flex; gap: var(--sc-8); height: 100%; align-items: center; padding: 0 var(--sc-gutter); will-change: transform; }
+  .quality-lead { flex: 0 0 30%; min-width: 280px; }
+  .quality-lead h2 { font-size: clamp(var(--sc-t-lg), 4vw, var(--sc-t-3xl)); line-height: 1.1; font-weight: 600; }
+  .quality-lead p { margin-top: var(--sc-3); font-size: var(--sc-t-base); line-height: 1.6; color: var(--sc-ink-soft); }
+  .quality-item { flex: 0 0 45%; min-width: 320px; max-width: 480px; }
+  .quality-plate {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    border-radius: var(--sc-radius-lg);
+    overflow: hidden;
+    background: var(--sc-surface);
+    box-shadow: var(--sc-e3);
+  }
+  .quality-plate img { width: 100%; height: 100%; object-fit: cover; }
+  .quality-plate-caption {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    padding: var(--sc-4);
+    background: linear-gradient(180deg, transparent 0%, rgba(11,10,8,0.9) 100%);
+  }
+  .quality-plate-caption h3 { font-family: var(--sc-font-display); font-weight: 500; font-size: var(--sc-t-lg); }
+  .quality-plate-caption p { font-size: var(--sc-t-sm); color: var(--sc-ink-soft); margin-top: var(--sc-1); }
+
+  /* Provenance hover card (signature move) */
+  .provenance-card {
+    position: fixed;
+    z-index: 1000;
+    pointer-events: none;
+    max-width: 320px;
+    padding: var(--sc-5);
+    background: var(--sc-surface);
+    border: 1px solid rgba(242,232,221,0.12);
+    border-radius: var(--sc-radius-lg);
+    box-shadow: var(--sc-e3);
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+    transition: opacity 180ms var(--sc-ease-out), transform 180ms var(--sc-ease-out);
+    font-family: var(--sc-font-text);
+    font-size: var(--sc-t-sm);
+    line-height: 1.55;
+  }
+  .provenance-card.visible { opacity: 1; transform: translateY(0) scale(1); }
+  .provenance-card__species { font-family: var(--sc-font-display); font-weight: 600; font-size: var(--sc-t-lg); margin-bottom: var(--sc-3); color: var(--sc-accent); }
+  .provenance-card__row { display: flex; justify-content: space-between; gap: var(--sc-4); padding: var(--sc-2) 0; border-bottom: 1px solid rgba(242,232,221,0.08); }
+  .provenance-card__row:last-child { border-bottom: none; }
+  .provenance-card__label { color: var(--sc-ink-soft); }
+  .provenance-card__value { color: var(--sc-ink); font-weight: 500; text-align: right; }
+  @media (prefers-reduced-motion: reduce) {
+    .provenance-card { transition: opacity 120ms var(--sc-ease-out); }
+    .provenance-card.visible { transform: none; }
+  }
+
+  /* Act 4 — Variety: pin + kinetic type */
+  .variety-stage { position: relative; height: 100%; }
+  .variety-bg { position: absolute; inset: 0; z-index: 0; }
+  .variety-bg video { width: 100%; height: 100%; object-fit: cover; opacity: 0.35; }
+  .variety-copy { position: relative; z-index: 1; height: 100%; display: flex; flex-direction: column; justify-content: center; padding: 0 var(--sc-gutter); max-width: 60ch; margin: 0 auto; }
+  .variety-line { opacity: 0; transform: translateY(12px); transition: opacity 300ms var(--sc-ease-out), transform 300ms var(--sc-ease-out); }
+  .variety-line.visible { opacity: 1; transform: translateY(0); }
+  .variety-line--label { font-family: var(--sc-font-display); font-weight: 600; font-size: clamp(var(--sc-t-base), 2.5vw, var(--sc-t-xl)); color: var(--sc-accent); text-transform: uppercase; letter-spacing: 0.08em; }
+  .variety-line--value { font-size: clamp(var(--sc-t-lg), 3vw, var(--sc-t-2xl)); font-weight: 400; line-height: 1.3; }
+  .variety-line--meta { font-size: var(--sc-t-base); color: var(--sc-ink-soft); }
+  @media (prefers-reduced-motion: reduce) {
+    .variety-line { transition: opacity 200ms var(--sc-ease-out); transform: none; }
+    .variety-line.visible { transform: none; }
+  }
+
+  /* Act 5 — Action: pin + pointer (provenance demo + CTA) */
+  .action-stage { position: relative; height: 100%; }
+  .action-inner { position: relative; z-index: 1; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 0 var(--sc-gutter); }
+  .action-headline { font-size: clamp(var(--sc-t-xl), 5vw, var(--sc-t-4xl)); line-height: 1.1; font-weight: 600; max-width: 36ch; margin-bottom: var(--sc-4); }
+  .action-subtext { font-size: var(--sc-t-lg); line-height: 1.6; color: var(--sc-ink-soft); max-width: 48ch; margin-bottom: var(--sc-8); }
+  .action-demo { margin-bottom: var(--sc-8); }
+  .action-demo .quality-plate { max-width: 400px; margin: 0 auto; }
+  .cta-primary {
+    font-family: var(--sc-font-text);
+    font-weight: 600;
+    font-size: var(--sc-t-base);
+    color: var(--sc-accent-ink);
+    background: var(--sc-accent);
+    padding: var(--sc-3) var(--sc-8);
+    border-radius: 100px;
+    text-decoration: none;
+    transition: transform 120ms var(--sc-ease-out), box-shadow 120ms var(--sc-ease-out);
+    box-shadow: var(--sc-e2);
+  }
+  .cta-primary:hover { transform: translateY(-2px); box-shadow: var(--sc-e3); }
+  .cta-primary:active { transform: translateY(1px) scale(0.98); }
+  @media (hover: none) { .cta-primary:hover { transform: none; box-shadow: var(--sc-e2); } }
+
+  /* Footer */
+  .foot { margin-top: var(--sc-8); padding-top: var(--sc-6); border-top: 1px solid rgba(242,232,221,0.12); text-align: center; }
+  .foot p { font-size: var(--sc-t-sm); color: var(--sc-ink-soft); }
+  .foot .mark { opacity: 0.6; }
+</style>
+</head>
+<body>
+
+<span data-sc-progress></span>
+<div class="sc-grain" aria-hidden="true"></div>
+
+<header class="site-bar">
+  <span class="mark">seepic</span>
+  <a href="#join" class="cta-nav cta">Order</a>
+</header>
+
+<main id="top">
+
+  <!-- 1 · ATMOSPHERE: reveal (dimensional hero) -->
+  <section data-sc-act="reveal" data-sc-reveal="up" data-sc-reveal-at="0 0.45" data-sc-span="2.6" data-sc-dwell="0.3" data-sc-drift="#0B0A08">
+    <div data-sc-stage class="hero-stage">
+      <div class="hero-layer hero-layer--bg" style="background-image: url('assets/01-bg.jpg');" aria-hidden="true"></div>
+      <div class="hero-layer hero-layer--mid" style="background-image: url('assets/01-mid.png');" aria-hidden="true"></div>
+      <div class="hero-layer hero-layer--fg" style="background-image: url('assets/01-fg.png');" aria-hidden="true"></div>
+      <div class="hero-copy" data-sc-cue="0 0.8 0">
+        <h1 class="hero-headline sc-display sc-display--xl" data-sc-kinetic="lines">The ocean, traced to your plate.</h1>
+        <p class="hero-subtext sc-body">Every fish carries a story — the vessel, the captain, the coordinates, the morning water temperature. Hover any cut to read it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · PROCESS: scrub (macro texture) -->
+  <section data-sc-act="scrub" data-sc-span="2.4" data-sc-dwell="0.32" data-sc-drift="#14100D">
+    <div data-sc-stage class="process-stage">
+      <img class="process-poster sc-stage__poster" src="assets/02-poster.webp" alt="">
+      <video data-sc-scrub data-sc-src="assets/02.mp4" data-sc-src-mobile="assets/02-m.mp4" muted playsinline></video>
+      <div class="process-scrim sc-scrim--lead" aria-hidden="true"></div>
+      <div class="process-copy" data-sc-cue="0.1 0.9">
+        <h2 class="process-headline sc-display sc-display--lg" data-sc-kinetic="lines">Respect the ingredient. Honor the craft.</h2>
+        <p class="process-subtext sc-body">Knife meets scale at dawn. Ice crystals hold the brine. Each pass of the blade is a decision — grain direction, temperature, pressure. The difference between a fillet and a masterpiece is attention you can taste.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · QUALITY: pan (lateral gallery) — PEAK ACT -->
+  <section data-sc-act="pan" data-sc-span="4.0" data-sc-drift="#0E0D0A" data-sc-pan="0.05">
+    <div data-sc-stage class="quality-stage">
+      <div class="quality-rail" data-sc-pan-target>
+        <div class="quality-lead sc-stack" data-sc-in data-sc-stagger="70">
+          <h2 class="sc-display sc-display--md">The catch, curated.</h2>
+          <p class="sc-body">Six specimens. One standard: landed at peak, handled with reverence, plated like jewelry. Scroll horizontally to explore.</p>
+        </div>
+
+        <article class="quality-item" data-provenance-json='{"species":"Hokkaido Scallop","vessel":"FV Yukimaru","captain":"Kenji Sato","coordinates":"43.12°N 141.38°E","date":"2025-01-18","tempC":2.1,"method":"Hand-dived"}'>
+          <div class="quality-plate" data-sc-tilt="4">
+            <img src="assets/03-01.jpg" width="1280" height="960" alt="Hokkaido scallop on white ceramic plate, natural light">
+            <div class="quality-plate-caption"><h3>Hokkaido Scallop</h3><p>Hand-dived, 2.1°C</p></div>
+          </div>
+        </article>
+
+        <article class="quality-item" data-provenance-json='{"species":"Norwegian King Crab","vessel":"FV Havbris","captain":"Erik Nilsen","coordinates":"70.42°N 31.15°E","date":"2025-01-15","tempC":1.8,"method":"Pot-caught"}'>
+          <div class="quality-plate" data-sc-tilt="4">
+            <img src="assets/03-02.jpg" width="1280" height="960" alt="Norwegian king crab leg on slate, claw intact">
+            <div class="quality-plate-caption"><h3>Norwegian King Crab</h3><p>Pot-caught, 1.8°C</p></div>
+          </div>
+        </article>
+
+        <article class="quality-item" data-provenance-json='{"species":"Ikejime Bluefin Tuna","vessel":"FV Shinkai","captain":"Takeshi Yamamoto","coordinates":"35.68°N 139.77°E","date":"2025-01-20","tempC":16.4,"method":"Ikejime"}'>
+          <div class="quality-plate" data-sc-tilt="4">
+            <img src="assets/03-03.jpg" width="1280" height="960" alt="Bluefin tuna akami slice showing marbling">
+            <div class="quality-plate-caption"><h3>Ikejime Bluefin</h3><p>Ikejime, 16.4°C</p></div>
+          </div>
+        </article>
+
+        <article class="quality-item" data-provenance-json='{"species":"Maine Lobster","vessel":"FV Dawn Treader","captain":"Sarah Mitchell","coordinates":"43.66°N 70.26°W","date":"2025-01-19","tempC":4.2,"method":"Trap-caught"}'>
+          <div class="quality-plate" data-sc-tilt="4">
+            <img src="assets/03-04.jpg" width="1280" height="960" alt="Maine lobster whole, claw bands removed">
+            <div class="quality-plate-caption"><h3>Maine Lobster</h3><p>Trap-caught, 4.2°C</p></div>
+          </div>
+        </article>
+
+        <article class="quality-item" data-provenance-json='{"species":"Faroe Islands Salmon","vessel":"FV Norðlys","captain":"Páll Jensen","coordinates":"62.01°N 6.77°W","date":"2025-01-17","tempC":8.7,"method":"Line-caught"}'>
+          <div class="quality-plate" data-sc-tilt="4">
+            <img src="assets/03-05.jpg" width="1280" height="960" alt="Faroe salmon fillet, skin crisp, flesh coral">
+            <div class="quality-plate-caption"><h3>Faroe Salmon</h3><p>Line-caught, 8.7°C</p></div>
+          </div>
+        </article>
+
+        <article class="quality-item" data-provenance-json='{"species":"Galician Percebes","vessel":"FV Mar de Fuego","captain":"Manuel Ortega","coordinates":"42.88°N 9.18°W","date":"2025-01-16","tempC":13.2,"method":"Hand-harvested"}'>
+          <div class="quality-plate" data-sc-tilt="4">
+            <img src="assets/03-06.jpg" width="1280" height="960" alt="Percebes (gooseneck barnacles) in seawater ice">
+            <div class="quality-plate-caption"><h3>Galician Percebes</h3><p>Hand-harvested, 13.2°C</p></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · VARIETY: pin + kinetic type -->
+  <section data-sc-act="pin" data-sc-span="3.2" data-sc-drift="#14100D">
+    <div data-sc-stage class="variety-stage">
+      <div class="variety-bg">
+        <video data-sc-src="assets/04-bg.mp4" data-sc-src-mobile="assets/04-bg-m.mp4" muted playsinline loop></video>
+      </div>
+      <div class="variety-copy">
+        <p class="variety-line variety-line--label" data-sc-cue="0 0.25">Standard</p>
+        <p class="variety-line variety-line--value" data-sc-cue="0.15 0.45">Ikejime or live-haul only. No net-trawled, no stressed flesh.</p>
+        <p class="variety-line variety-line--meta" data-sc-cue="0.3 0.55">Every vessel audited. Every captain named.</p>
+
+        <p class="variety-line variety-line--label" data-sc-cue="0.4 0.65">Temperature</p>
+        <p class="variety-line variety-line--value" data-sc-cue="0.5 0.75">Core temp logged at catch, hold, and dock. Cold chain unbroken.</p>
+        <p class="variety-line variety-line--meta" data-sc-cue="0.6 0.85">You see the exact water temperature on every cut.</p>
+
+        <p class="variety-line variety-line--label" data-sc-cue="0.7 0.9">Traceability</p>
+        <p class="variety-line variety-line--value" data-sc-cue="0.8 1.0">Vessel. Captain. Coordinates. Date. Method. One hover reveals all.</p>
+        <p class="variety-line variety-line--meta" data-sc-cue="0.85 1.0">No blockchain. No QR codes. Just truth, made tactile.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · ACTION: pin + pointer (provenance demo + CTA) — LAST ELEMENT -->
+  <section id="join" data-sc-act="pin" data-sc-span="1.3" data-sc-drift="#0B0A08" data-sc-spotlight>
+    <div data-sc-stage class="action-stage">
+      <div class="action-inner">
+        <h2 class="action-headline sc-display sc-display--lg" data-sc-cue="0.06" data-sc-kinetic="lines">Taste the difference provenance makes.</h2>
+        <p class="action-subtext sc-body" data-sc-cue="0.12">Hover the scallop below. See its life story. Then order the catch that speaks to you.</p>
+
+        <div class="action-demo" data-sc-cue="0.22">
+          <article class="quality-item" data-provenance-json='{"species":"Hokkaido Scallop","vessel":"FV Yukimaru","captain":"Kenji Sato","coordinates":"43.12°N 141.38°E","date":"2025-01-18","tempC":2.1,"method":"Hand-dived"}'>
+            <div class="quality-plate" data-sc-tilt="4">
+              <img src="assets/03-01.jpg" width="1280" height="960" alt="Hokkaido scallop on white ceramic plate">
+              <div class="quality-plate-caption"><h3>Hokkaido Scallop</h3><p>Hand-dived, 2.1°C — hover for full story</p></div>
+            </div>
+          </article>
+        </div>
+
+        <a href="#" class="cta cta-primary" data-sc-magnet="0.26" data-sc-cue="0.32" data-sc-rise="0">Order</a>
+      </div>
+      <footer class="foot">
+        <p class="mark">seepic</p>
+        <p>Premium seafood with full provenance. © 2025 seepic.</p>
+      </footer>
+    </div>
+  </section>
+
+</main>
+
+<!-- Provenance hover card (signature move) -->
+<div class="provenance-card" id="provenanceCard" aria-hidden="true" role="tooltip">
+  <div class="provenance-card__species" id="provSpecies"></div>
+  <div class="provenance-card__row"><span class="provenance-card__label">Vessel</span><span class="provenance-card__value" id="provVessel"></span></div>
+  <div class="provenance-card__row"><span class="provenance-card__label">Captain</span><span class="provenance-card__value" id="provCaptain"></span></div>
+  <div class="provenance-card__row"><span class="provenance-card__label">Coordinates</span><span class="provenance-card__value" id="provCoords"></span></div>
+  <div class="provenance-card__row"><span class="provenance-card__label">Caught</span><span class="provenance-card__value" id="provDate"></span></div>
+  <div class="provenance-card__row"><span class="provenance-card__label">Water temp</span><span class="provenance-card__value" id="provTemp"></span></div>
+  <div class="provenance-card__row"><span class="provenance-card__label">Method</span><span class="provenance-card__value" id="provMethod"></span></div>
+</div>
+
+<script src="scrollcraft.js"></script>
+<script src="provenance.js"></script>
+<script>ScrollCraft.mount(document.body);</script>
+</body>
+</html>

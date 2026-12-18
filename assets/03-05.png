@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="960" viewBox="0 0 1280 960">
+  <defs>
+    <linearGradient id="plate5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5E8DD"/>
+      <stop offset="100%" style="stop-color:#E8D8CC"/>
+    </linearGradient>
+    <linearGradient id="salmon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#E88868"/>
+      <stop offset="40%" style="stop-color:#F8A888"/>
+      <stop offset="60%" style="stop-color:#F8C8A8"/>
+      <stop offset="100%" style="stop-color:#E88868"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="960" fill="url(#plate5)"/>
+  <ellipse cx="640" cy="480" rx="320" ry="120" fill="url(#salmon)"/>
+  <ellipse cx="640" cy="480" rx="300" ry="100" fill="none" stroke="#F8A888" stroke-width="1" opacity="0.4"/>
+  <line x1="400" y1="480" x2="880" y2="480" stroke="#E88868" stroke-width="0.5" opacity="0.3"/>
+  <line x1="450" y1="420" x2="830" y2="540" stroke="#E88868" stroke-width="0.5" opacity="0.2"/>
+</svg>

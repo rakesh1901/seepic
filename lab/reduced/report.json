@@ -1,0 +1,1474 @@
+{
+  "doc": {
+    "height": 9921,
+    "vh": 900,
+    "acts": [
+      "reveal",
+      "scrub",
+      "pan",
+      "pin",
+      "pin"
+    ],
+    "world": null
+  },
+  "report": [
+    {
+      "i": 0,
+      "y": 0,
+      "pct": 0,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0.877
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "scrub",
+      "stages": [
+        0,
+        111,
+        2271,
+        5871,
+        8751
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(11,10,8)"
+    },
+    {
+      "i": 1,
+      "y": 21,
+      "pct": 0,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0.9
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "scrub",
+      "stages": [
+        -21,
+        90,
+        2250,
+        5850,
+        8730
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(11,10,8)"
+    },
+    {
+      "i": 2,
+      "y": 91,
+      "pct": 1,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0.978
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "scrub",
+      "stages": [
+        -91,
+        20,
+        2180,
+        5780,
+        8660
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(11,10,8)"
+    },
+    {
+      "i": 3,
+      "y": 136,
+      "pct": 2,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 1
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "scrub",
+      "stages": [
+        -136,
+        -25,
+        2135,
+        5735,
+        8615
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(11,10,8)"
+    },
+    {
+      "i": 4,
+      "y": 378,
+      "pct": 4,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "Respect the ingredient. Honor the craft. Knife",
+          "o": 0.81
+        }
+      ],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 1
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "scrub",
+      "stages": [
+        -378,
+        -267,
+        1893,
+        5493,
+        8373
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(17,14,11)"
+    },
+    {
+      "i": 5,
+      "y": 620,
+      "pct": 7,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Respect the ingredient. Honor the craft.",
+          "dir": "light-on-dark",
+          "worst": 15.27,
+          "mean": 15.82
+        }
+      ],
+      "cues": [
+        {
+          "t": "Respect the ingredient. Honor the craft. Knife",
+          "o": 1
+        }
+      ],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 1
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "scrub",
+      "stages": [
+        -620,
+        -509,
+        1651,
+        5251,
+        8131
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(20,16,13)"
+    },
+    {
+      "i": 6,
+      "y": 862,
+      "pct": 10,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Respect the ingredient. Honor the craft.",
+          "dir": "light-on-dark",
+          "worst": 15.27,
+          "mean": 15.82
+        }
+      ],
+      "cues": [
+        {
+          "t": "Respect the ingredient. Honor the craft. Knife",
+          "o": 1
+        }
+      ],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 1
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "scrub",
+      "stages": [
+        -862,
+        -751,
+        1409,
+        5009,
+        7889
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(20,16,13)"
+    },
+    {
+      "i": 7,
+      "y": 1104,
+      "pct": 12,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "Respect the ingredient. Honor the craft. Knife",
+          "o": 0.81
+        }
+      ],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 1
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "scrub",
+      "stages": [
+        -1104,
+        -993,
+        1167,
+        4767,
+        7647
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(20,16,13)"
+    },
+    {
+      "i": 8,
+      "y": 1346,
+      "pct": 15,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 1
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "scrub",
+      "stages": [
+        -1346,
+        -1235,
+        925,
+        4525,
+        7405
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(20,16,13)"
+    },
+    {
+      "i": 9,
+      "y": 1461,
+      "pct": 16,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0.9
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "scrub",
+      "stages": [
+        -1461,
+        -1350,
+        810,
+        4410,
+        7290
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(20,16,13)"
+    },
+    {
+      "i": 10,
+      "y": 1596,
+      "pct": 18,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0.75
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "scrub",
+      "stages": [
+        -1596,
+        -1485,
+        675,
+        4275,
+        7155
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(20,16,13)"
+    },
+    {
+      "i": 11,
+      "y": 1731,
+      "pct": 19,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0.6
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "scrub",
+      "stages": [
+        -1731,
+        -1620,
+        540,
+        4140,
+        7020
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(20,16,13)"
+    },
+    {
+      "i": 12,
+      "y": 2325,
+      "pct": 26,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "pan",
+      "stages": [
+        -2325,
+        -2214,
+        -54,
+        3546,
+        6426
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(20,16,13)"
+    },
+    {
+      "i": 13,
+      "y": 2844,
+      "pct": 32,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "pan",
+      "stages": [
+        -2844,
+        -2733,
+        -573,
+        3027,
+        5907
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(16,14,11)"
+    },
+    {
+      "i": 14,
+      "y": 3362,
+      "pct": 37,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "pan",
+      "stages": [
+        -3362,
+        -3251,
+        -1091,
+        2509,
+        5389
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(14,13,10)"
+    },
+    {
+      "i": 15,
+      "y": 3880,
+      "pct": 43,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "pan",
+      "stages": [
+        -3880,
+        -3769,
+        -1609,
+        1991,
+        4871
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(14,13,10)"
+    },
+    {
+      "i": 16,
+      "y": 4399,
+      "pct": 49,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "pan",
+      "stages": [
+        -4399,
+        -4288,
+        -2128,
+        1472,
+        4352
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(14,13,10)"
+    },
+    {
+      "i": 17,
+      "y": 4917,
+      "pct": 55,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "pan",
+      "stages": [
+        -4917,
+        -4806,
+        -2646,
+        954,
+        3834
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(14,13,10)"
+    },
+    {
+      "i": 18,
+      "y": 5911,
+      "pct": 66,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "Standard",
+          "o": 0.18
+        }
+      ],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "pin",
+      "stages": [
+        -5911,
+        -5800,
+        -3640,
+        -40,
+        2840
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(14,13,10)"
+    },
+    {
+      "i": 19,
+      "y": 6291,
+      "pct": 70,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "Standard",
+          "o": 0.51
+        },
+        {
+          "t": "Ikejime or live-haul only. No net-trawled, no ",
+          "o": 0.77
+        }
+      ],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "pin",
+      "stages": [
+        -6291,
+        -6180,
+        -4020,
+        -420,
+        2460
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(18,15,12)"
+    },
+    {
+      "i": 20,
+      "y": 6671,
+      "pct": 74,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Every vessel audited. Every captain name",
+          "dir": "light-on-dark",
+          "worst": 5.98,
+          "mean": 5.98
+        }
+      ],
+      "cues": [
+        {
+          "t": "Ikejime or live-haul only. No net-trawled, no ",
+          "o": 0.52
+        },
+        {
+          "t": "Every vessel audited. Every captain named.",
+          "o": 1
+        }
+      ],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "pin",
+      "stages": [
+        -6671,
+        -6560,
+        -4400,
+        -800,
+        2080
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(20,16,13)"
+    },
+    {
+      "i": 21,
+      "y": 7051,
+      "pct": 78,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Core temp logged at catch, hold, and doc",
+          "dir": "light-on-dark",
+          "worst": 15.65,
+          "mean": 15.65
+        }
+      ],
+      "cues": [
+        {
+          "t": "Temperature",
+          "o": 0.81
+        },
+        {
+          "t": "Core temp logged at catch, hold, and dock. Col",
+          "o": 1
+        }
+      ],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "pin",
+      "stages": [
+        -7051,
+        -6940,
+        -4780,
+        -1180,
+        1700
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(20,16,13)"
+    },
+    {
+      "i": 22,
+      "y": 7431,
+      "pct": 82,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "You see the exact water temperature on e",
+          "dir": "light-on-dark",
+          "worst": 5.98,
+          "mean": 5.98
+        },
+        {
+          "t": "Traceability",
+          "dir": "light-on-dark",
+          "worst": 6.02,
+          "mean": 6.02
+        }
+      ],
+      "cues": [
+        {
+          "t": "You see the exact water temperature on every c",
+          "o": 0.92
+        },
+        {
+          "t": "Traceability",
+          "o": 1
+        }
+      ],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "pin",
+      "stages": [
+        -7431,
+        -7320,
+        -5160,
+        -1560,
+        1320
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(20,16,13)"
+    },
+    {
+      "i": 23,
+      "y": 7812,
+      "pct": 87,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "Vessel. Captain. Coordinates. Date. Method. On",
+          "o": 0.25
+        },
+        {
+          "t": "No blockchain. No QR codes. Just truth, made t",
+          "o": 0.41
+        }
+      ],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "pin",
+      "stages": [
+        -7812,
+        -7701,
+        -5541,
+        -1941,
+        939
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(20,16,13)"
+    },
+    {
+      "i": 24,
+      "y": 8757,
+      "pct": 97,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "pin",
+      "stages": [
+        -8757,
+        -8646,
+        -6486,
+        -2886,
+        -6
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(20,16,13)"
+    },
+    {
+      "i": 25,
+      "y": 8808,
+      "pct": 98,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Taste the difference provenance makes.",
+          "dir": "light-on-dark",
+          "worst": 16.16,
+          "mean": 16.16
+        }
+      ],
+      "cues": [
+        {
+          "t": "Taste the difference provenance makes.",
+          "o": 1
+        },
+        {
+          "t": "Hover the scallop below. See its life story. T",
+          "o": 0.51
+        }
+      ],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "pin",
+      "stages": [
+        -8808,
+        -8697,
+        -6537,
+        -2937,
+        -57
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(14,12,10)"
+    },
+    {
+      "i": 26,
+      "y": 8860,
+      "pct": 98,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Taste the difference provenance makes.",
+          "dir": "light-on-dark",
+          "worst": 16.36,
+          "mean": 16.36
+        },
+        {
+          "t": "Hover the scallop below. See its life st",
+          "dir": "light-on-dark",
+          "worst": 6.25,
+          "mean": 6.25
+        },
+        {
+          "t": "Hokkaido ScallopHand-dived, 2.1°C — hove",
+          "dir": "light-on-dark",
+          "worst": 16.36,
+          "mean": 16.36
+        }
+      ],
+      "cues": [
+        {
+          "t": "Taste the difference provenance makes.",
+          "o": 1
+        },
+        {
+          "t": "Hover the scallop below. See its life story. T",
+          "o": 1
+        },
+        {
+          "t": "Hokkaido ScallopHand-dived, 2.1°C — hover for ",
+          "o": 1
+        },
+        {
+          "t": "Order",
+          "o": 0.44
+        }
+      ],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "pin",
+      "stages": [
+        -8860,
+        -8749,
+        -6589,
+        -2989,
+        -109
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(11,10,8)"
+    },
+    {
+      "i": 27,
+      "y": 8912,
+      "pct": 99,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Taste the difference provenance makes.",
+          "dir": "light-on-dark",
+          "worst": 16.36,
+          "mean": 16.36
+        },
+        {
+          "t": "Hover the scallop below. See its life st",
+          "dir": "light-on-dark",
+          "worst": 6.25,
+          "mean": 6.25
+        },
+        {
+          "t": "Hokkaido ScallopHand-dived, 2.1°C — hove",
+          "dir": "light-on-dark",
+          "worst": 16.36,
+          "mean": 16.36
+        },
+        {
+          "t": "Order",
+          "dir": "own-fill",
+          "worst": 5.97,
+          "mean": 5.97
+        }
+      ],
+      "cues": [
+        {
+          "t": "Taste the difference provenance makes.",
+          "o": 1
+        },
+        {
+          "t": "Hover the scallop below. See its life story. T",
+          "o": 1
+        },
+        {
+          "t": "Hokkaido ScallopHand-dived, 2.1°C — hover for ",
+          "o": 1
+        },
+        {
+          "t": "Order",
+          "o": 1
+        }
+      ],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "pin",
+      "stages": [
+        -8912,
+        -8801,
+        -6641,
+        -3041,
+        -161
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(11,10,8)"
+    },
+    {
+      "i": 28,
+      "y": 8964,
+      "pct": 99,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Taste the difference provenance makes.",
+          "dir": "light-on-dark",
+          "worst": 16.36,
+          "mean": 16.36
+        },
+        {
+          "t": "Hover the scallop below. See its life st",
+          "dir": "light-on-dark",
+          "worst": 6.25,
+          "mean": 6.25
+        },
+        {
+          "t": "Hokkaido ScallopHand-dived, 2.1°C — hove",
+          "dir": "light-on-dark",
+          "worst": 16.36,
+          "mean": 16.36
+        },
+        {
+          "t": "Order",
+          "dir": "own-fill",
+          "worst": 5.97,
+          "mean": 5.97
+        }
+      ],
+      "cues": [
+        {
+          "t": "Taste the difference provenance makes.",
+          "o": 1
+        },
+        {
+          "t": "Hover the scallop below. See its life story. T",
+          "o": 1
+        },
+        {
+          "t": "Hokkaido ScallopHand-dived, 2.1°C — hover for ",
+          "o": 1
+        },
+        {
+          "t": "Order",
+          "o": 1
+        }
+      ],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "pin",
+      "stages": [
+        -8964,
+        -8853,
+        -6693,
+        -3093,
+        -213
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(11,10,8)"
+    },
+    {
+      "i": 29,
+      "y": 9016,
+      "pct": 100,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Taste the difference provenance makes.",
+          "dir": "light-on-dark",
+          "worst": 16.36,
+          "mean": 16.36
+        },
+        {
+          "t": "Hover the scallop below. See its life st",
+          "dir": "light-on-dark",
+          "worst": 6.25,
+          "mean": 6.25
+        },
+        {
+          "t": "Hokkaido ScallopHand-dived, 2.1°C — hove",
+          "dir": "light-on-dark",
+          "worst": 16.36,
+          "mean": 16.36
+        },
+        {
+          "t": "Order",
+          "dir": "own-fill",
+          "worst": 5.97,
+          "mean": 5.97
+        }
+      ],
+      "cues": [
+        {
+          "t": "Taste the difference provenance makes.",
+          "o": 1
+        },
+        {
+          "t": "Hover the scallop below. See its life story. T",
+          "o": 1
+        },
+        {
+          "t": "Hokkaido ScallopHand-dived, 2.1°C — hover for ",
+          "o": 1
+        },
+        {
+          "t": "Order",
+          "o": 1
+        }
+      ],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "pin",
+      "stages": [
+        -9016,
+        -8905,
+        -6745,
+        -3145,
+        -265
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(11,10,8)"
+    },
+    {
+      "i": 30,
+      "y": 9021,
+      "pct": 100,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Taste the difference provenance makes.",
+          "dir": "light-on-dark",
+          "worst": 16.36,
+          "mean": 16.36
+        },
+        {
+          "t": "Hover the scallop below. See its life st",
+          "dir": "light-on-dark",
+          "worst": 6.25,
+          "mean": 6.25
+        },
+        {
+          "t": "Hokkaido ScallopHand-dived, 2.1°C — hove",
+          "dir": "light-on-dark",
+          "worst": 16.36,
+          "mean": 16.36
+        },
+        {
+          "t": "Order",
+          "dir": "own-fill",
+          "worst": 5.97,
+          "mean": 5.97
+        }
+      ],
+      "cues": [
+        {
+          "t": "Taste the difference provenance makes.",
+          "o": 1
+        },
+        {
+          "t": "Hover the scallop below. See its life story. T",
+          "o": 1
+        },
+        {
+          "t": "Hokkaido ScallopHand-dived, 2.1°C — hover for ",
+          "o": 1
+        },
+        {
+          "t": "Order",
+          "o": 1
+        }
+      ],
+      "clips": [
+        {
+          "painted": false,
+          "t": 0,
+          "dur": 0,
+          "vis": 0
+        }
+      ],
+      "rails": [
+        0
+      ],
+      "wipes": [
+        "none"
+      ],
+      "act": "pin",
+      "stages": [
+        -9021,
+        -8910,
+        -6750,
+        -3150,
+        -270
+      ],
+      "segs": [],
+      "custom": [],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "rgb(11,10,8)"
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "failed": []
+}

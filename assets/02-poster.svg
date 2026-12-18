@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="proc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#14100D"/>
+      <stop offset="100%" style="stop-color:#1A1510"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#proc)"/>
+  <text x="960" y="540" font-family="Archivo,system-ui" font-size="24" fill="#9A8F83" text-anchor="middle" opacity="0.4">PROCESS — Macro Texture Placeholder</text>
+</svg>

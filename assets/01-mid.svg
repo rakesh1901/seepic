@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <!-- Mid ground: suspended hero fish silhouette -->
+  <defs>
+    <linearGradient id="midFade" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" style="stop-color:#000000;stop-opacity:0"/>
+      <stop offset="40%" style="stop-color:#1A1510;stop-opacity:0.6"/>
+      <stop offset="60%" style="stop-color:#1A1510;stop-opacity:0.6"/>
+      <stop offset="100%" style="stop-color:#000000;stop-opacity:0"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="960" cy="540" rx="400" ry="180" fill="url(#midFade)" transform="rotate(-5 960 540)"/>
+  <ellipse cx="960" cy="540" rx="380" ry="160" fill="none" stroke="#2A231A" stroke-width="2" transform="rotate(-5 960 540)" opacity="0.4"/>
+</svg>
